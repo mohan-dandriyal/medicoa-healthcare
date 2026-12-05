@@ -123,7 +123,7 @@ export default function TeamSection() {
   };
 
   return (
-    <Section className="isolate overflow-hidden bg-[#FAFFFC] mb-10 mt-4 pb-14 pt-8 sm:mt-10 sm:pt-14">
+    <Section className="isolate overflow-hidden bg-[#FAFFFC] pb-14 pt-10 sm:pt-20">
       {/* Background shapes */}
        {/* Decorative background shapes */}
                   <DecorativebackgroundTopLeft className="" />

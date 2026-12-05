@@ -50,7 +50,7 @@ export default function AboutSection() {
     return (
         <section
             id={about.id}
-            className="relative isolate overflow-hidden bg-[#FAFFFC] py-14 my-10"
+            className="relative isolate overflow-hidden bg-[#FAFFFC] py-18"
             style={{
                 backgroundImage : `url(/other/about-bg.png)`,
                 backgroundRepeat : "no-repeat",

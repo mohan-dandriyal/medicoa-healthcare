@@ -99,7 +99,7 @@ export default function StatisticsSection() {
 
     return (
         <Section
-            className="isolate overflow-hidden bg-[#f3f9f9] py-14 sm:my-10"
+            className="isolate overflow-hidden bg-[#f3f9f9] py-18"
         >
             {/* Decorative background circles */}
             {/* Decorative background shapes */}

@@ -179,7 +179,7 @@ export default function TestimonialsSection() {
 
   return (
     <Section
-      className="isolate overflow-hidden bg-[#FAFFFC] py-14 my-10"
+      className="isolate overflow-hidden bg-[#FAFFFC] py-20"
     >
 
       {/* Decorative background shapes */}

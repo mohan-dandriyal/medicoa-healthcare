@@ -37,7 +37,7 @@ export default function ProductsSection() {
     return (
         <section
             id={products.id}
-            className="relative isolate overflow-hidden bg-[#F9FFFC] py-14 my-10"
+            className="relative isolate overflow-hidden bg-[#F9FFFC] py-20"
         >
 
             {/* Decorative background */}

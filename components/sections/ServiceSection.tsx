@@ -70,7 +70,7 @@ export default function ServicesSection() {
     return (
         <section
             id={services.id}
-            className="relative isolate overflow-hidden bg-[#FAFFFC] py-14 my-10"
+            className="relative isolate overflow-hidden bg-[#FAFFFC] py-18"
         >
            {/* Decorative background shapes */}
             <DecorativebackgroundTopLeft className="w-[380px] h-[500px] -top-84" />

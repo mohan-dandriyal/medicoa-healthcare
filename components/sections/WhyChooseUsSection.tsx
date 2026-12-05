@@ -37,7 +37,7 @@ export default function WhyChooseUsSection() {
     return (
         <section
             id={whyChooseUs.id}
-            className="relative isolate overflow-hidden bg-white sm:pt-14 pt-3 sm:pb-32 pb-12 my-10"
+            className="relative isolate overflow-hidden bg-white sm:pt-18 pt-3 sm:pb-40 pb-12"
             style={{
                 backgroundImage: `url(/other/whyChooseBorder.png)`,
                 backgroundPosition: "center bottom",
