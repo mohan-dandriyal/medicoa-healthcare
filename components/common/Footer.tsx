@@ -20,7 +20,7 @@ import type { SvgIconComponent } from "@mui/icons-material";
 
 import { FooterSectionData } from "@/type/template.type";
 
-import { MainContainer } from "@/components/layout/layout";
+import { MainContainer } from "@/components/common/MainContainer/MainContainer";
 
 const footer = FooterSectionData;
 

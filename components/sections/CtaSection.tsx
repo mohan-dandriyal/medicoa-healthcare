@@ -11,7 +11,8 @@ import {
 } from "framer-motion";
 
 import { CtaSectionData } from "@/type/template.type";
-import { MainContainer, Paragraph } from "../layout/layout";
+import { MainContainer } from "@/components/common/MainContainer/MainContainer";
+import { Paragraph } from "@/components/common/Paragraph/Paragraph";
 
 
 const cta = CtaSectionData;

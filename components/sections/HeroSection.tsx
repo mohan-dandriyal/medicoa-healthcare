@@ -8,7 +8,8 @@ import { motion, useReducedMotion } from "framer-motion";
 import ArrowForwardRoundedIcon from "@mui/icons-material/ArrowForwardRounded";
 
 import { HeroSectionData } from "@/type/template.type";
-import { MainContainer, Paragraph } from "../layout/layout";
+import { MainContainer } from "@/components/common/MainContainer/MainContainer";
+import { Paragraph } from "@/components/common/Paragraph/Paragraph";
 
 const hero = HeroSectionData;
 

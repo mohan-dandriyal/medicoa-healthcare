@@ -15,13 +15,11 @@ import type { SvgIconComponent } from "@mui/icons-material";
 
 import { WhyChooseSectionData } from "@/type/template.type";
 
-import {
-    SectionTitle,
-    SectionHighlight,
-    Paragraph,
-    MainContainer,
-    SectionEyebrow,
-} from "@/components/layout/layout";
+import { SectionTitle } from "@/components/common/SectionTitle/SectionTitle";
+import { SectionHighlight } from "@/components/common/SectionHighlight/SectionHighlight";
+import { Paragraph } from "@/components/common/Paragraph/Paragraph";
+import { MainContainer } from "@/components/common/MainContainer/MainContainer";
+import { SectionEyebrow } from "@/components/common/SectionEyebrow/SectionEyebrow";
 import { DecorativebackgroundTopLeft, DecorativebackgroundTopRight } from "../common/Decorativebackground";
 
 const whyChooseUs = WhyChooseSectionData;

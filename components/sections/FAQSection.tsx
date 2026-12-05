@@ -19,14 +19,12 @@ import {
 
 import { FaqsSectionData } from "@/type/template.type";
 
-import {
-    MainContainer,
-    Section,
-    SectionTitle,
-    SectionEyebrow,
-    SectionHighlight,
-    Paragraph,
-} from "@/components/layout/layout";
+import { MainContainer } from "@/components/common/MainContainer/MainContainer";
+import { Section } from "@/components/common/Section/Section";
+import { SectionTitle } from "@/components/common/SectionTitle/SectionTitle";
+import { SectionEyebrow } from "@/components/common/SectionEyebrow/SectionEyebrow";
+import { SectionHighlight } from "@/components/common/SectionHighlight/SectionHighlight";
+import { Paragraph } from "@/components/common/Paragraph/Paragraph";
 import { DecorativebackgroundBottomLeft, DecorativebackgroundBottomRight, DecorativebackgroundTopLeft, DecorativebackgroundTopRight } from "../common/Decorativebackground";
 
 const faq = FaqsSectionData;

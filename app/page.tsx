@@ -16,7 +16,6 @@ import { Suspense } from "react";
  function HomePageSections() {
   return (
     <>
-      <Header />
 
       <main className="flow-root shrink-0">
         <HeroSection />
@@ -31,7 +30,6 @@ import { Suspense } from "react";
         <ProductsSection />
         <ContactSection />
       </main>
-      <Footer />
     </>
   );
 }

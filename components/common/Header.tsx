@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 
 import { headerData } from "@/type/template.type";
-import { MainContainer } from "../layout/layout";
+import { MainContainer } from "@/components/common/MainContainer/MainContainer";
 
 const { brand, navigation, settings } = headerData;
 

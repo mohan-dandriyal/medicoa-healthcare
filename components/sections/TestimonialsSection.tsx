@@ -39,7 +39,12 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 
 import { TestimonialsSectionData } from "@/type/template.type";
-import { MainContainer, Paragraph, Section, SectionEyebrow, SectionHighlight, SectionTitle } from "@/components/layout/layout";
+import { MainContainer } from "@/components/common/MainContainer/MainContainer";
+import { Paragraph } from "@/components/common/Paragraph/Paragraph";
+import { Section } from "@/components/common/Section/Section";
+import { SectionEyebrow } from "@/components/common/SectionEyebrow/SectionEyebrow";
+import { SectionHighlight } from "@/components/common/SectionHighlight/SectionHighlight";
+import { SectionTitle } from "@/components/common/SectionTitle/SectionTitle";
 import { DecorativebackgroundBottomLeft, DecorativebackgroundBottomRight, DecorativebackgroundTopRight } from "../common/Decorativebackground";
 
 

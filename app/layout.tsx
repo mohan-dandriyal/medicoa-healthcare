@@ -2,6 +2,9 @@
 import type { Metadata } from "next";
 
 import "./globals.css";
+import Header from "@/components/common/Header";
+import Footer from "@/components/common/Footer";
+import { Suspense } from "react";
 
 const fontStylesheet = "https://fonts.googleapis.com/css2?" + [
   "family=Geist:wght@100..900",
@@ -22,12 +25,14 @@ export default function RootLayout({
 }: LayoutProps<"/">) {
   return (
     <html lang="en" className="h-full antialiased">
-      <head>
-        <link rel="stylesheet" href={fontStylesheet} />
-      </head>
       <body className="min-h-full flex flex-col">
-        {children}
+        <Suspense>
+          <Header />
+          {children}
+          <Footer />
+        </Suspense>
       </body>
+
     </html>
   );
 }

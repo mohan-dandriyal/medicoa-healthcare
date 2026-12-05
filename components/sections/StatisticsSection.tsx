@@ -20,7 +20,9 @@ import {
 import type { SvgIconComponent } from "@mui/icons-material";
 
 import { StatisticsData } from "@/type/template.type";
-import { MainContainer, Paragraph, Section } from "../layout/layout";
+import { MainContainer } from "@/components/common/MainContainer/MainContainer";
+import { Paragraph } from "@/components/common/Paragraph/Paragraph";
+import { Section } from "@/components/common/Section/Section";
 import { DecorativebackgroundTopLeft, DecorativebackgroundTopRight } from "../common/Decorativebackground";
 
 
